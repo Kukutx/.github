@@ -1,0 +1,52 @@
+name: Bug report
+description: Report a reproducible problem
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Before submitting, remove tokens, credentials, private URLs, personal data, and any other sensitive information from logs, screenshots, and examples.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened, and what did you expect instead?
+      placeholder: Describe the problem clearly and concisely.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Provide the smallest reliable sequence that reproduces the issue.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include relevant OS, runtime, application, browser, extension, or package versions.
+      placeholder: Version and environment details
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Logs or additional context
+      description: Add sanitized logs, screenshots, or other context if useful. Do not include secrets or private data.
+
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Sensitive information check
+      options:
+        - label: I removed tokens, credentials, private URLs, personal data, and other secrets from this report.
+          required: true
